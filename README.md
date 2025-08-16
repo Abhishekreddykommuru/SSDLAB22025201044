@@ -68,8 +68,7 @@ Goal: Use a cursor to iterate over all subscribers and print their names.
 - Outputs appear as multiple result sets in Workbench unless you collect them into a temp table.
 
 # Execution :
-```
-Copy paste all procedure in Q1 
+``` 
  use : 
  CALL ListAllSubscribers();
 
